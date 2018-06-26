@@ -10,3 +10,5 @@ Updating Book by Book ID:
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP7/Documentation/4.JPG?raw=true)  
 Book is updated in database:  
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP7/Documentation/5.JPG?raw=true)  
+Added new book:   
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP7/Documentation/6.JPG?raw=true)  
