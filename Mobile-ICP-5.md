@@ -9,6 +9,15 @@ Added delete and update feature for Employee and Employer. Added two extra butto
 * Update button in Employee page calls UpdateInDB() function which searches row by first-name and updates values in Employee DB.  
 * Delete button in Employer page calls DeleteFromDB() function which searches row by name and deletes the row from Employer DB.  
 * Update button in Employer page calls UpdateInDB() function which searches row by name and updates values in Employer DB.  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/0.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/1.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/2.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/3.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/4.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/5.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/6.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/7.JPG?raw=true)  
+
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8667.PNG?raw=true)
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8668.PNG?raw=true)  
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8669.PNG?raw=true)
@@ -25,7 +34,8 @@ Added delete and update feature for Employee and Employer. Added two extra butto
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8680.PNG?raw=true)   
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8681.PNG?raw=true)
 ### Firebase  
-Added logout functionality for HomeActivity, when Logout button is clicked user is redirected to LoginActivity page.     
+Added logout functionality for HomeActivity, when Logout button is clicked user is redirected to LoginActivity page.  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/8.JPG?raw=true)       
  ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8663.PNG?raw=true) 
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8665.PNG?raw=true)   
 ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8666.PNG?raw=true) 
