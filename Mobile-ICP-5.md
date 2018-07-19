@@ -1,12 +1,17 @@
 # Mobile - ICP - 5
 ## Task - 1
 ### SQLite
-
+[Task 1 - Source Code](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Source%20Code/sourcecode5/SQLiteSampleApp-master)  
+[Task 2 - Source Code](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Source%20Code/sourcecode5/FireBaseApp)   
+[Screenshots](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Documentation)   
 Added delete and update feature for Employee and Employer. Added two extra buttons: Delete and Update.    
 * Delete button in Employee page calls DeleteFromDb() function which searches row by first-name and deletes the row from Employee DB.    
 * Update button in Employee page calls UpdateInDB() function which searches row by first-name and updates values in Employee DB.  
 * Delete button in Employer page calls DeleteFromDB() function which searches row by name and deletes the row from Employer DB.  
 * Update button in Employer page calls UpdateInDB() function which searches row by name and updates values in Employer DB. 
 ### Firebase  
-Added logout functionality for HomeActivity, when Logout button is clicked user is redirected to LoginActivity page.   
- 
+Added logout functionality for HomeActivity, when Logout button is clicked user is redirected to LoginActivity page.     
+ ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8663.PNG?raw=true) 
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8665.PNG?raw=true)   
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8666.PNG?raw=true) 
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8663.PNG?raw=true)
