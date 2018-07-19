@@ -8,7 +8,22 @@ Added delete and update feature for Employee and Employer. Added two extra butto
 * Delete button in Employee page calls DeleteFromDb() function which searches row by first-name and deletes the row from Employee DB.    
 * Update button in Employee page calls UpdateInDB() function which searches row by first-name and updates values in Employee DB.  
 * Delete button in Employer page calls DeleteFromDB() function which searches row by name and deletes the row from Employer DB.  
-* Update button in Employer page calls UpdateInDB() function which searches row by name and updates values in Employer DB. 
+* Update button in Employer page calls UpdateInDB() function which searches row by name and updates values in Employer DB.  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8667.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8668.PNG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8669.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8670.PNG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8671.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8672.PNG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8673.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8674.PNG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8675.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8676.PNG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8677.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8678.PNG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8679.PNG?raw=true)
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8680.PNG?raw=true)   
+![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8681.PNG?raw=true)
 ### Firebase  
 Added logout functionality for HomeActivity, when Logout button is clicked user is redirected to LoginActivity page.     
  ![](https://github.com/Gnkhakimova/CS5590/blob/master/ICP%2012/Documentation/IMG_8663.PNG?raw=true) 
