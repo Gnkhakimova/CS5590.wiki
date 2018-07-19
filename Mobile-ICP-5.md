@@ -3,7 +3,8 @@
 ### SQLite
 [Task 1 - Source Code](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Source%20Code/sourcecode5/SQLiteSampleApp-master)  
 [Task 2 - Source Code](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Source%20Code/sourcecode5/FireBaseApp)   
-[Screenshots](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Documentation)   
+[Screenshots](https://github.com/Gnkhakimova/CS5590/tree/master/ICP%2012/Documentation)  
+[Link to video on YouTube](https://www.youtube.com/watch?v=I9yVFlrbHTg)     
 Added delete and update feature for Employee and Employer. Added two extra buttons: Delete and Update.    
 * Delete button in Employee page calls DeleteFromDb() function which searches row by first-name and deletes the row from Employee DB.    
 * Update button in Employee page calls UpdateInDB() function which searches row by first-name and updates values in Employee DB.  
